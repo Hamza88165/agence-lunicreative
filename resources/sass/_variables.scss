@@ -1,0 +1,47 @@
+// ============================================================
+// VARIABLES BOOTSTRAP — AVANT l'import Bootstrap
+// ============================================================
+
+// Palette agence
+$primary:        #E31E24;
+$dark:           #1C1C1C;
+
+// ── Corps : clair maintenant ──
+$body-bg:        #FFFFFF;
+$body-color:     #1C1C1C;
+
+// Cards sur fond clair
+$card-bg:        #FFFFFF;
+$border-color:   #E8E8E8;
+
+// Navbar reste sombre
+$navbar-dark-color:           rgba(255,255,255,.82);
+$navbar-dark-hover-color:     #E31E24;
+$navbar-dark-active-color:    #E31E24;
+$navbar-dark-brand-color:     #FFFFFF;
+
+// Liens
+$link-color:        #E31E24;
+$link-hover-color:  #c0181d;
+$link-decoration:   none;
+
+// Typographie
+$font-family-sans-serif: 'Inter', system-ui, -apple-system, sans-serif;
+$headings-font-weight:   700;
+$headings-color:         #1C1C1C;
+$font-size-base:         1rem;
+
+// Dropdowns
+$dropdown-bg:                #FFFFFF;
+$dropdown-border-color:      #E8E8E8;
+$dropdown-link-color:        #1C1C1C;
+$dropdown-link-hover-bg:     #FFF5F5;
+$dropdown-link-hover-color:  #E31E24;
+$dropdown-link-active-bg:    #E31E24;
+$dropdown-link-active-color: #FFFFFF;
+
+// Boutons
+$btn-font-weight:  600;
+$btn-border-radius: 0.5rem;
+$border-radius:     0.5rem;
+$border-radius-lg:  0.75rem;

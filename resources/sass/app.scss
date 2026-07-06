@@ -1,0 +1,588 @@
+// 1. Variables custom
+@import 'variables';
+
+// 2. Bootstrap
+@import 'bootstrap/scss/bootstrap';
+
+// ============================================================
+// CSS CUSTOM PROPERTIES
+// ============================================================
+:root {
+    --rouge:        #E31E24;
+    --rouge-hover:  #c0181d;
+    --rouge-light:  #fff0f0;
+    --noir:         #1C1C1C;
+    --gris-fonce:   #232323;
+    --gris-clair:   #F8F8F8;
+    --gris-border:  #E8E8E8;
+    --texte:        #1C1C1C;
+    --texte-doux:   #555555;
+    --texte-muted:  #888888;
+    --blanc:        #FFFFFF;
+
+    // Ombres
+    --shadow-sm:    0 2px 8px rgba(0,0,0,.07);
+    --shadow-md:    0 4px 20px rgba(0,0,0,.10);
+    --shadow-lg:    0 8px 40px rgba(0,0,0,.12);
+    --shadow-rouge: 0 8px 32px rgba(227,30,36,.20);
+}
+
+// ============================================================
+// UTILITAIRES COULEURS
+// ============================================================
+.text-rouge       { color: var(--rouge) !important; }
+.text-doux        { color: var(--texte-doux) !important; }
+.bg-clair         { background-color: var(--gris-clair) !important; }
+.bg-blanc         { background-color: var(--blanc) !important; }
+.bg-noir          { background-color: var(--noir) !important; }
+
+// ============================================================
+// BOUTONS
+// ============================================================
+.btn-rouge {
+    background-color: var(--rouge);
+    color: #fff;
+    border: none;
+    font-weight: 600;
+    transition: background-color .25s ease,
+                transform .2s ease,
+                box-shadow .25s ease;
+
+    &:hover, &:focus {
+        background-color: var(--rouge-hover);
+        color: #fff;
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-rouge);
+    }
+
+    &:active { transform: translateY(0); }
+}
+
+.btn-outline-rouge {
+    border: 2px solid var(--rouge);
+    color: var(--rouge);
+    background: transparent;
+    font-weight: 600;
+    transition: all .25s ease;
+
+    &:hover {
+        background-color: var(--rouge);
+        color: #fff;
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-rouge);
+    }
+}
+
+// ============================================================
+// SÉPARATEUR ACCENT
+// ============================================================
+.divider-rouge {
+    width: 56px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--rouge), rgba(227,30,36,.3));
+    border-radius: 2px;
+    margin-bottom: 1.25rem;
+}
+
+// ============================================================
+// NAVBAR — reste sombre
+// ============================================================
+.navbar-agence {
+    background-color: var(--noir);
+    border-bottom: 1px solid rgba(255,255,255,.06);
+    padding-top: .85rem;
+    padding-bottom: .85rem;
+    transition: box-shadow .3s ease, padding .3s ease;
+
+    &.scrolled {
+        box-shadow: 0 4px 32px rgba(0,0,0,.35);
+        padding-top: .6rem;
+        padding-bottom: .6rem;
+    }
+
+    .nav-link {
+        font-weight: 500;
+        font-size: .93rem;
+        color: rgba(255,255,255,.82);
+        padding: .45rem .8rem;
+        position: relative;
+        transition: color .2s ease;
+
+        &::after {
+            content: '';
+            position: absolute;
+            bottom: 0; left: .8rem; right: .8rem;
+            height: 2px;
+            background: var(--rouge);
+            border-radius: 2px;
+            transform: scaleX(0);
+            transition: transform .25s ease;
+        }
+
+        &:hover, &.active {
+            color: var(--rouge);
+            &::after { transform: scaleX(1); }
+        }
+    }
+
+    .dropdown-menu {
+        background: #FFFFFF;
+        border: 1px solid var(--gris-border);
+        border-radius: $border-radius;
+        box-shadow: var(--shadow-lg);
+        margin-top: .5rem;
+        min-width: 240px;
+    }
+
+    .dropdown-item {
+        color: var(--texte);
+        padding: .55rem 1rem;
+        font-size: .9rem;
+        transition: all .15s ease;
+
+        &:hover, &:focus {
+            background: var(--rouge-light);
+            color: var(--rouge);
+            padding-left: 1.3rem;
+        }
+
+        &.active {
+            background: var(--rouge);
+            color: #fff;
+        }
+    }
+}
+
+// ============================================================
+// CARDS — fond blanc, ombre, hover rouge
+// ============================================================
+.card-custom {
+    background: var(--blanc);
+    border: 1px solid var(--gris-border);
+    border-radius: $border-radius-lg;
+    color: var(--texte);
+    box-shadow: var(--shadow-sm);
+    transition: transform .3s ease,
+                box-shadow .3s ease,
+                border-color .3s ease;
+
+    &:hover {
+        transform: translateY(-6px);
+        box-shadow: var(--shadow-rouge);
+        border-color: rgba(227,30,36,.2);
+    }
+}
+
+// ============================================================
+// SECTIONS — alternance blanc / gris-clair
+// ============================================================
+.section-py       { padding-top: 5rem; padding-bottom: 5rem; }
+.section-blanc    { background-color: var(--blanc); }
+.section-clair    { background-color: var(--gris-clair); }
+
+.section-title {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--texte);
+}
+
+.section-subtitle {
+    color: var(--texte-doux);
+    font-size: 1.05rem;
+    max-width: 640px;
+}
+
+// Label de section (petit texte rouge au-dessus du titre)
+.section-label {
+    color: var(--rouge);
+    font-weight: 600;
+    font-size: .8rem;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    display: block;
+    margin-bottom: .5rem;
+}
+
+// ============================================================
+// HERO PAGES INTERNES
+// ============================================================
+.hero-interne {
+    position: relative;
+    min-height: 340px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+
+    // Image de fond
+    &__bg {
+        position: absolute;
+        inset: 0;
+        background-size: cover;
+        background-position: center;
+        transform: scale(1.06);
+        transition: transform 6s ease;
+
+        // Overlay dégradé magazine
+        &::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                105deg,
+                rgba(28,28,28,.90) 0%,
+                rgba(28,28,28,.72) 50%,
+                rgba(227,30,36,.25) 100%
+            );
+        }
+    }
+
+    // Légère animation parallaxe au chargement
+    &.loaded &__bg {
+        transform: scale(1);
+    }
+
+    &__content {
+        position: relative;
+        z-index: 2;
+        padding: 4rem 0 3rem;
+    }
+
+    // Ligne décorative gauche
+    &__content::before {
+        content: '';
+        display: block;
+        width: 4px;
+        height: 60px;
+        background: var(--rouge);
+        border-radius: 2px;
+        margin-bottom: 1.5rem;
+    }
+}
+
+// ============================================================
+// ANIMATIONS AU SCROLL (classes ajoutées par JS)
+// ============================================================
+
+// État initial — invisible
+.anim-fade-up,
+.anim-fade-left,
+.anim-fade-right,
+.anim-zoom-in {
+    opacity: 0;
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+.anim-fade-up    { transform: translateY(40px); }
+.anim-fade-left  { transform: translateX(-40px); }
+.anim-fade-right { transform: translateX(40px); }
+.anim-zoom-in    { transform: scale(.94); }
+
+// État visible — ajouté par l'Intersection Observer
+.anim-fade-up.visible,
+.anim-fade-left.visible,
+.anim-fade-right.visible,
+.anim-zoom-in.visible {
+    opacity: 1;
+    transform: none;
+}
+
+// Accessibilité : pas d'animation bloquante
+@media (prefers-reduced-motion: reduce) {
+    .anim-fade-up,
+    .anim-fade-left,
+    .anim-fade-right,
+    .anim-zoom-in {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+// Délais en cascade pour les grilles
+@for $i from 1 through 8 {
+    .anim-delay-#{$i} {
+        transition-delay: #{$i * 0.1}s;
+    }
+}
+
+// ============================================================
+// ICONE BADGE (rond coloré devant le titre)
+// ============================================================
+.icone-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px; height: 46px;
+    background: var(--rouge-light);
+    color: var(--rouge);
+    border-radius: 12px;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+    transition: background .25s ease, transform .25s ease;
+
+    .card-custom:hover & {
+        background: var(--rouge);
+        color: #fff;
+        transform: rotate(-6deg) scale(1.1);
+    }
+}
+
+// ============================================================
+// FOOTER — reste sombre
+// ============================================================
+.footer-agence {
+    background-color: var(--noir);
+    border-top: 1px solid rgba(255,255,255,.06);
+    color: rgba(255,255,255,.65);
+
+    a {
+        color: rgba(255,255,255,.6);
+        text-decoration: none;
+        transition: color .2s ease, padding-left .15s ease;
+        &:hover { color: var(--rouge); padding-left: 4px; }
+    }
+
+    .footer-title {
+        color: #fff;
+        font-weight: 700;
+        font-size: 1rem;
+        margin-bottom: 1.25rem;
+        padding-bottom: .6rem;
+        position: relative;
+        &::after {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 0;
+            width: 32px; height: 2px;
+            background: var(--rouge);
+            border-radius: 2px;
+        }
+    }
+
+    .footer-bottom {
+        border-top: 1px solid rgba(255,255,255,.06);
+        font-size: .85rem;
+        color: rgba(255,255,255,.38);
+    }
+
+    .social-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 38px; height: 38px;
+        border-radius: 10px;
+        background: rgba(255,255,255,.07);
+        color: rgba(255,255,255,.7);
+        font-size: 1rem;
+        transition: all .2s ease;
+        padding-left: 0 !important;
+
+        &:hover {
+            background: var(--rouge);
+            color: #fff;
+            transform: translateY(-3px);
+        }
+    }
+}
+
+// ============================================================
+// BOUTONS FLOTTANTS
+// ============================================================
+.floating-actions {
+    position: fixed;
+    bottom: 1.75rem;
+    right: 1.75rem;
+    z-index: 1050;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: .6rem;
+}
+
+.floating-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    font-size: 1.25rem;
+    color: #fff;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(0,0,0,.18);
+    transition: transform .25s ease,
+                box-shadow .25s ease,
+                width .3s ease,
+                border-radius .3s ease;
+    overflow: hidden;
+    white-space: nowrap;
+
+    // Label caché par défaut
+    .floating-label {
+        display: none;
+        font-size: .82rem;
+        font-weight: 600;
+        margin-left: .5rem;
+        opacity: 0;
+        max-width: 0;
+        overflow: hidden;
+        transition: max-width .3s ease, opacity .3s ease;
+    }
+
+    // Hover : s'élargit pour montrer le label
+    &:hover {
+        width: auto;
+        min-width: 48px;
+        border-radius: 24px;
+        padding: 0 1rem 0 .85rem;
+        box-shadow: 0 6px 24px rgba(0,0,0,.22);
+        transform: translateY(-2px);
+        color: #fff;
+
+        .floating-label {
+            display: inline;
+            max-width: 220px;
+            opacity: 1;
+        }
+    }
+}
+
+// Couleurs individuelles
+.floating-whatsapp {
+    background: #25D366;
+    box-shadow: 0 4px 16px rgba(37,211,102,.35);
+    &:hover { box-shadow: 0 6px 24px rgba(37,211,102,.5); }
+}
+
+.floating-facebook {
+    background: #1877F2;
+    box-shadow: 0 4px 16px rgba(24,119,242,.35);
+    &:hover { box-shadow: 0 6px 24px rgba(24,119,242,.5); }
+}
+
+.floating-phone {
+    background: var(--rouge);
+    box-shadow: 0 4px 16px rgba(227,30,36,.35);
+    &:hover { box-shadow: 0 6px 24px rgba(227,30,36,.5); }
+}
+
+.floating-email {
+    background: #6B46C1;
+    box-shadow: 0 4px 16px rgba(107,70,193,.35);
+    &:hover { box-shadow: 0 6px 24px rgba(107,70,193,.5); }
+}
+
+.floating-top {
+    background: var(--noir);
+    box-shadow: 0 4px 16px rgba(0,0,0,.25);
+    transition: transform .25s ease,
+                box-shadow .25s ease,
+                opacity .35s ease,
+                pointer-events 0s;
+
+    &:hover {
+        background: var(--rouge);
+        box-shadow: 0 6px 24px rgba(227,30,36,.4);
+        transform: translateY(-3px);
+        width: 48px;
+        border-radius: 50%;
+        padding: 0;
+
+        // Override : le top ne s'élargit pas
+        .floating-label { display: none; }
+    }
+}
+
+// Mobile : labels masqués, boutons plus petits
+@media (max-width: 575px) {
+    .floating-actions {
+        bottom: 1.25rem;
+        right: 1.25rem;
+        gap: .5rem;
+    }
+
+    .floating-btn {
+        width: 44px;
+        height: 44px;
+        font-size: 1.1rem;
+
+        &:hover {
+            width: 44px;
+            border-radius: 50%;
+            padding: 0;
+
+            .floating-label { display: none; }
+        }
+    }
+}
+
+// ============================================================
+// FORMULAIRES SUR FOND CLAIR
+// ============================================================
+.form-control-clair,
+.form-select-clair {
+    background: var(--blanc);
+    border: 1.5px solid var(--gris-border);
+    color: var(--texte);
+    border-radius: .5rem;
+    transition: border-color .2s ease, box-shadow .2s ease;
+
+    &::placeholder { color: var(--texte-muted); }
+
+    &:focus {
+        border-color: var(--rouge);
+        box-shadow: 0 0 0 3px rgba(227,30,36,.1);
+        background: var(--blanc);
+        color: var(--texte);
+        outline: none;
+    }
+}
+
+// ============================================================
+// BREADCRUMB SUR HERO SOMBRE
+// ============================================================
+.breadcrumb-hero {
+    .breadcrumb-item {
+        color: rgba(255,255,255,.55);
+        font-size: .85rem;
+        + .breadcrumb-item::before { color: rgba(255,255,255,.3); }
+    }
+    .breadcrumb-item a { color: rgba(255,255,255,.75); }
+    .breadcrumb-item a:hover { color: var(--rouge); }
+    .breadcrumb-item.active { color: rgba(255,255,255,.55); }
+}
+
+// ============================================================
+// STATS BAND
+// ============================================================
+.stats-band {
+    background: var(--rouge);
+    .stat-item {
+        border-right: 1px solid rgba(255,255,255,.2);
+        &:last-child { border-right: none; }
+    }
+}
+
+// ============================================================
+// CAROUSEL CLIENTS
+// ============================================================
+@keyframes scrollLogos {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+.clients-track-wrapper:hover .clients-track {
+    animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .clients-track {
+        animation: none !important;
+        flex-wrap: wrap;
+        width: 100% !important;
+        justify-content: center;
+    }
+}

@@ -1,0 +1,2936 @@
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    
+    <title>L&#039;unicreative à Fès - Agence web, communication et publicité</title>
+    <meta name="description" content="Notre agence a Fes, spécialisé dans la création site web, communication et publicité. L&#039;unicreative">
+            <meta name="keywords" content="agence communication, services informatiques, conception et création graphique, design et création 3D, impression numérique et offset, création site web">
+        <meta property="og:title"       content="Agence web, publicité et communication à Fès - L&#039;unicreative">
+    <meta property="og:description" content="Notre agence a Fes, spécialisé dans la création site web, communication et publicité. L&#039;unicreative">
+    <meta property="og:type"        content="website">
+
+    
+    <link rel="icon" type="image/png" href="http://127.0.0.1:8765/images/logo/favicon.png">
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    
+    <script type="module" src="http://[::1]:5173/@vite/client"></script><link rel="stylesheet" href="http://[::1]:5173/resources/sass/app.scss" /><script type="module" src="http://[::1]:5173/resources/js/app.js"></script>
+    
+    <style>
+    /* Supprime border-right sur le dernier item */
+    .stat-item:last-child { border-right: none; }
+
+    /* Sur mobile : retire le border au milieu */
+    @media (max-width: 767px) {
+        .stat-item:nth-child(2) { border-right: none; }
+        .stat-item:nth-child(3) { border-right: 1px solid rgba(255,255,255,.18); }
+    }
+</style>
+<style>
+    .valeur-card:hover .valeur-bar  { width: 100%; }
+    .valeur-card:hover .valeur-icon {
+        background: var(--rouge);
+        color: #fff;
+        transform: rotate(-8deg) scale(1.1);
+    }
+    .valeur-card:hover [data-num] {
+        color: rgba(227,30,36,.12);
+    }
+</style>
+</head>
+<body>
+
+    
+    <header>
+    <nav class="navbar navbar-agence navbar-expand-lg sticky-top"
+         aria-label="Navigation principale">
+        <div class="container">
+
+            
+            <a class="navbar-brand d-flex align-items-center gap-2"
+               href="http://127.0.0.1:8765">
+                <img src="http://127.0.0.1:8765/images/logo/logo.png"
+                     alt="L&#039;unicreative"
+                     height="42"
+                     onerror="this.style.display='none'; this.nextElementSibling.style.display='inline'">
+                
+                <span style="display:none; color:#E31E24; font-weight:800; font-size:1.2rem;">
+                    L'uni<span style="color:#fff;">creative</span>
+                </span>
+            </a>
+
+            
+            <button class="navbar-toggler border-0 p-1"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarMain"
+                    aria-controls="navbarMain"
+                    aria-expanded="false"
+                    aria-label="Ouvrir le menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1 py-2 py-lg-0">
+
+                    
+                    <li class="nav-item">
+                        <a class="nav-link active"
+                           href="http://127.0.0.1:8765">
+                            Accueil
+                        </a>
+                    </li>
+
+                    
+                    <li class="nav-item">
+                        <a class="nav-link "
+                           href="http://127.0.0.1:8765/a-propos">
+                            À Propos
+                        </a>
+                    </li>
+
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle "
+                           href="http://127.0.0.1:8765/services"
+                           role="button"
+                           data-bs-toggle="dropdown"
+                           aria-expanded="false">
+                            Nos Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a class="dropdown-item fw-semibold text-rouge"
+                                   href="http://127.0.0.1:8765/services">
+                                    <i class="bi bi-grid me-2"></i>Tous les services
+                                </a>
+                            </li>
+                            <li><hr class="dropdown-divider" style="border-color: rgba(255,255,255,.08);"></li>
+                                                            <li>
+                                    <a class="dropdown-item "
+                                       href="http://127.0.0.1:8765/services/creation-site-web">
+                                        Création Site Web
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a class="dropdown-item "
+                                       href="http://127.0.0.1:8765/services/conception-creation-graphique">
+                                        Conception Graphique
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a class="dropdown-item "
+                                       href="http://127.0.0.1:8765/services/impression-numerique-offset">
+                                        Impression Numérique Et Offset
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a class="dropdown-item "
+                                       href="http://127.0.0.1:8765/services/creation-application-logiciel">
+                                        Création Des Applications
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a class="dropdown-item "
+                                       href="http://127.0.0.1:8765/services/conception-evenementielle">
+                                        Événementielle
+                                    </a>
+                                </li>
+                                                            <li>
+                                    <a class="dropdown-item "
+                                       href="http://127.0.0.1:8765/services/design-creation-3d">
+                                        Design Et Création 3D
+                                    </a>
+                                </li>
+                                                    </ul>
+                    </li>
+
+                    
+                    <li class="nav-item">
+                        <a class="nav-link "
+                           href="http://127.0.0.1:8765/realisations">
+                            Réalisations
+                        </a>
+                    </li>
+
+                    
+                    <li class="nav-item">
+                        <a class="nav-link "
+                           href="http://127.0.0.1:8765/carriere">
+                            Carrière
+                        </a>
+                    </li>
+
+                    
+                    <li class="nav-item">
+                        <a class="nav-link "
+                           href="http://127.0.0.1:8765/contact">
+                            Contact
+                        </a>
+                    </li>
+
+                    
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-rouge px-4 py-2"
+                           href="http://127.0.0.1:8765/devis">
+                            <i class="bi bi-send me-1"></i>
+                            Devis gratuit
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+            
+
+        </div>
+    </nav>
+</header>
+    
+    <main id="main-content">
+        
+    
+    <section id="hero" class="position-relative overflow-hidden" style="min-height: 92vh;">
+
+    <div id="heroCarousel"
+         class="carousel slide carousel-fade h-100"
+         data-bs-ride="carousel"
+         data-bs-interval="5000">
+
+        
+        <div class="carousel-indicators">
+                            <button type="button"
+                        data-bs-target="#heroCarousel"
+                        data-bs-slide-to="0"
+                        class="active"
+                        aria-label="Slide 1">
+                </button>
+                            <button type="button"
+                        data-bs-target="#heroCarousel"
+                        data-bs-slide-to="1"
+                        class=""
+                        aria-label="Slide 2">
+                </button>
+                            <button type="button"
+                        data-bs-target="#heroCarousel"
+                        data-bs-slide-to="2"
+                        class=""
+                        aria-label="Slide 3">
+                </button>
+                            <button type="button"
+                        data-bs-target="#heroCarousel"
+                        data-bs-slide-to="3"
+                        class=""
+                        aria-label="Slide 4">
+                </button>
+                    </div>
+
+        
+        <div class="carousel-inner" style="min-height: 92vh;">
+                            <div class="carousel-item active"
+                     style="min-height: 92vh;">
+
+                    
+                    <div class="position-absolute top-0 start-0 w-100 h-100"
+                         style="
+                            background-image: url('http://127.0.0.1:8765/images/hero/creation-site-web.jpg');
+                            background-size: cover;
+                            background-position: center;
+                            min-height: 92vh;
+                         ">
+                        
+                        <div class="position-absolute top-0 start-0 w-100 h-100"
+                             style="background: linear-gradient(
+                                135deg,
+                                rgba(28,28,28,0.88) 0%,
+                                rgba(28,28,28,0.55) 50%,
+                                rgba(227,30,36,0.15) 100%
+                             );"></div>
+                    </div>
+
+                    
+                    <div class="position-relative d-flex align-items-center"
+                         style="min-height: 92vh;">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-lg-7 col-xl-6">
+
+                                    
+                                    <span class="badge mb-3 px-3 py-2"
+                                          style="background:rgba(227,30,36,.15);
+                                                 color:#E31E24;
+                                                 border:1px solid rgba(227,30,36,.3);
+                                                 font-size:.8rem;
+                                                 letter-spacing:.08em;">
+                                        <i class="bi bi-circle-fill me-1"
+                                           style="font-size:.4rem; vertical-align:middle;"></i>
+                                        L'unicreative — Fès
+                                    </span>
+
+                                    
+                                    <h1 class="display-3 fw-800 lh-1 mb-3"
+                                        style="font-size: clamp(2.2rem, 6vw, 4rem);
+                                               font-weight: 800;">
+                                        Création site web
+                                    </h1>
+
+                                    
+                                    <p class="lead mb-4"
+                                       style="color:rgba(255,255,255,.75);
+                                              font-size:clamp(1rem, 2.5vw, 1.2rem);
+                                              max-width:520px;">
+                                        site dynamique, eCommerce, vitrine...
+                                    </p>
+
+                                    
+                                    <p class="mb-4"
+                                       style="color:rgba(255,255,255,.5);
+                                              font-size:.95rem;
+                                              font-style:italic;">
+                                        "Plus vous êtes visible, plus vous attirez de clients"
+                                    </p>
+
+                                    
+                                    <div class="d-flex flex-wrap gap-3">
+                                        <a href="/services/creation-site-web"
+                                           class="btn btn-rouge btn-lg px-5 py-3">
+                                            <i class="bi bi-arrow-right-circle me-2"></i>
+                                            Découvrir
+                                        </a>
+                                        <a href="http://127.0.0.1:8765/devis"
+                                           class="btn btn-outline-light btn-lg px-5 py-3">
+                                            <i class="bi bi-send me-2"></i>
+                                            Devis gratuit
+                                        </a>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                            <div class="carousel-item "
+                     style="min-height: 92vh;">
+
+                    
+                    <div class="position-absolute top-0 start-0 w-100 h-100"
+                         style="
+                            background-image: url('http://127.0.0.1:8765/images/hero/impression-numerique.jpg');
+                            background-size: cover;
+                            background-position: center;
+                            min-height: 92vh;
+                         ">
+                        
+                        <div class="position-absolute top-0 start-0 w-100 h-100"
+                             style="background: linear-gradient(
+                                135deg,
+                                rgba(28,28,28,0.88) 0%,
+                                rgba(28,28,28,0.55) 50%,
+                                rgba(227,30,36,0.15) 100%
+                             );"></div>
+                    </div>
+
+                    
+                    <div class="position-relative d-flex align-items-center"
+                         style="min-height: 92vh;">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-lg-7 col-xl-6">
+
+                                    
+                                    <span class="badge mb-3 px-3 py-2"
+                                          style="background:rgba(227,30,36,.15);
+                                                 color:#E31E24;
+                                                 border:1px solid rgba(227,30,36,.3);
+                                                 font-size:.8rem;
+                                                 letter-spacing:.08em;">
+                                        <i class="bi bi-circle-fill me-1"
+                                           style="font-size:.4rem; vertical-align:middle;"></i>
+                                        L'unicreative — Fès
+                                    </span>
+
+                                    
+                                    <h1 class="display-3 fw-800 lh-1 mb-3"
+                                        style="font-size: clamp(2.2rem, 6vw, 4rem);
+                                               font-weight: 800;">
+                                        Impression
+                                    </h1>
+
+                                    
+                                    <p class="lead mb-4"
+                                       style="color:rgba(255,255,255,.75);
+                                              font-size:clamp(1rem, 2.5vw, 1.2rem);
+                                              max-width:520px;">
+                                        Impression Numérique Et Offset petite et grande format.
+                                    </p>
+
+                                    
+                                    <p class="mb-4"
+                                       style="color:rgba(255,255,255,.5);
+                                              font-size:.95rem;
+                                              font-style:italic;">
+                                        "Plus vous êtes visible, plus vous attirez de clients"
+                                    </p>
+
+                                    
+                                    <div class="d-flex flex-wrap gap-3">
+                                        <a href="/services/impression-numerique-offset"
+                                           class="btn btn-rouge btn-lg px-5 py-3">
+                                            <i class="bi bi-arrow-right-circle me-2"></i>
+                                            Découvrir
+                                        </a>
+                                        <a href="http://127.0.0.1:8765/devis"
+                                           class="btn btn-outline-light btn-lg px-5 py-3">
+                                            <i class="bi bi-send me-2"></i>
+                                            Devis gratuit
+                                        </a>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                            <div class="carousel-item "
+                     style="min-height: 92vh;">
+
+                    
+                    <div class="position-absolute top-0 start-0 w-100 h-100"
+                         style="
+                            background-image: url('http://127.0.0.1:8765/images/hero/panneau-publicitaire.jpg');
+                            background-size: cover;
+                            background-position: center;
+                            min-height: 92vh;
+                         ">
+                        
+                        <div class="position-absolute top-0 start-0 w-100 h-100"
+                             style="background: linear-gradient(
+                                135deg,
+                                rgba(28,28,28,0.88) 0%,
+                                rgba(28,28,28,0.55) 50%,
+                                rgba(227,30,36,0.15) 100%
+                             );"></div>
+                    </div>
+
+                    
+                    <div class="position-relative d-flex align-items-center"
+                         style="min-height: 92vh;">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-lg-7 col-xl-6">
+
+                                    
+                                    <span class="badge mb-3 px-3 py-2"
+                                          style="background:rgba(227,30,36,.15);
+                                                 color:#E31E24;
+                                                 border:1px solid rgba(227,30,36,.3);
+                                                 font-size:.8rem;
+                                                 letter-spacing:.08em;">
+                                        <i class="bi bi-circle-fill me-1"
+                                           style="font-size:.4rem; vertical-align:middle;"></i>
+                                        L'unicreative — Fès
+                                    </span>
+
+                                    
+                                    <h1 class="display-3 fw-800 lh-1 mb-3"
+                                        style="font-size: clamp(2.2rem, 6vw, 4rem);
+                                               font-weight: 800;">
+                                        Panneau publicitaire
+                                    </h1>
+
+                                    
+                                    <p class="lead mb-4"
+                                       style="color:rgba(255,255,255,.75);
+                                              font-size:clamp(1rem, 2.5vw, 1.2rem);
+                                              max-width:520px;">
+                                        Conception et Création Graphique (cartes visite, flyers, logos...)
+                                    </p>
+
+                                    
+                                    <p class="mb-4"
+                                       style="color:rgba(255,255,255,.5);
+                                              font-size:.95rem;
+                                              font-style:italic;">
+                                        "Plus vous êtes visible, plus vous attirez de clients"
+                                    </p>
+
+                                    
+                                    <div class="d-flex flex-wrap gap-3">
+                                        <a href="/services/conception-creation-graphique"
+                                           class="btn btn-rouge btn-lg px-5 py-3">
+                                            <i class="bi bi-arrow-right-circle me-2"></i>
+                                            Découvrir
+                                        </a>
+                                        <a href="http://127.0.0.1:8765/devis"
+                                           class="btn btn-outline-light btn-lg px-5 py-3">
+                                            <i class="bi bi-send me-2"></i>
+                                            Devis gratuit
+                                        </a>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                            <div class="carousel-item "
+                     style="min-height: 92vh;">
+
+                    
+                    <div class="position-absolute top-0 start-0 w-100 h-100"
+                         style="
+                            background-image: url('http://127.0.0.1:8765/images/hero/habillage-voiture.jpg');
+                            background-size: cover;
+                            background-position: center;
+                            min-height: 92vh;
+                         ">
+                        
+                        <div class="position-absolute top-0 start-0 w-100 h-100"
+                             style="background: linear-gradient(
+                                135deg,
+                                rgba(28,28,28,0.88) 0%,
+                                rgba(28,28,28,0.55) 50%,
+                                rgba(227,30,36,0.15) 100%
+                             );"></div>
+                    </div>
+
+                    
+                    <div class="position-relative d-flex align-items-center"
+                         style="min-height: 92vh;">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-lg-7 col-xl-6">
+
+                                    
+                                    <span class="badge mb-3 px-3 py-2"
+                                          style="background:rgba(227,30,36,.15);
+                                                 color:#E31E24;
+                                                 border:1px solid rgba(227,30,36,.3);
+                                                 font-size:.8rem;
+                                                 letter-spacing:.08em;">
+                                        <i class="bi bi-circle-fill me-1"
+                                           style="font-size:.4rem; vertical-align:middle;"></i>
+                                        L'unicreative — Fès
+                                    </span>
+
+                                    
+                                    <h1 class="display-3 fw-800 lh-1 mb-3"
+                                        style="font-size: clamp(2.2rem, 6vw, 4rem);
+                                               font-weight: 800;">
+                                        Habillage voiture
+                                    </h1>
+
+                                    
+                                    <p class="lead mb-4"
+                                       style="color:rgba(255,255,255,.75);
+                                              font-size:clamp(1rem, 2.5vw, 1.2rem);
+                                              max-width:520px;">
+                                        Habillage Véhicule Complet ou Partiel.
+                                    </p>
+
+                                    
+                                    <p class="mb-4"
+                                       style="color:rgba(255,255,255,.5);
+                                              font-size:.95rem;
+                                              font-style:italic;">
+                                        "Plus vous êtes visible, plus vous attirez de clients"
+                                    </p>
+
+                                    
+                                    <div class="d-flex flex-wrap gap-3">
+                                        <a href="/services/impression-numerique-offset"
+                                           class="btn btn-rouge btn-lg px-5 py-3">
+                                            <i class="bi bi-arrow-right-circle me-2"></i>
+                                            Découvrir
+                                        </a>
+                                        <a href="http://127.0.0.1:8765/devis"
+                                           class="btn btn-outline-light btn-lg px-5 py-3">
+                                            <i class="bi bi-send me-2"></i>
+                                            Devis gratuit
+                                        </a>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                    </div>
+
+        
+        <button class="carousel-control-prev" type="button"
+                data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Précédent</span>
+        </button>
+        <button class="carousel-control-next" type="button"
+                data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Suivant</span>
+        </button>
+
+    </div>
+
+    
+    <div class="position-absolute bottom-0 start-50 translate-middle-x mb-4
+                d-none d-lg-flex flex-column align-items-center gap-1"
+         style="z-index:10;">
+        <span style="color:rgba(255,255,255,.4); font-size:.7rem; letter-spacing:.15em;">
+            SCROLL
+        </span>
+        <div style="width:1px; height:40px;
+                    background:linear-gradient(to bottom, rgba(255,255,255,.3), transparent);">
+        </div>
+    </div>
+
+</section>
+    
+    <section class="stats-band py-0">
+    <div class="container-fluid px-0">
+        <div class="row g-0 text-center text-white">
+
+            
+                            <div class="col-6 col-md-3 stat-item position-relative overflow-hidden"
+                     style="padding: 2.5rem 1rem 2rem;
+                            border-right: 1px solid rgba(255,255,255,.18);
+                            cursor: default;
+                            transition: background .3s ease;"
+                     data-max="7000"
+                     onmouseover="this.style.background='rgba(0,0,0,.12)'"
+                     onmouseout="this.style.background='transparent'">
+
+                    
+                    <i class="bi bi-briefcase-fill d-block mb-2"
+                       style="font-size: 1.6rem;
+                              opacity: .85;
+                              transition: transform .3s ease;"
+                       onmouseover="this.style.transform='scale(1.2) rotate(-8deg)'"
+                       onmouseout="this.style.transform='scale(1) rotate(0)'">
+                    </i>
+
+                    
+                    <div class="stat-valeur fw-800 lh-1 mb-1"
+                         style="font-size: clamp(2rem, 4vw, 2.8rem);
+                                font-weight: 800;
+                                transition: transform .25s ease;">
+                        +7000
+                    </div>
+
+                    
+                    <div class="stat-label mb-3"
+                         style="font-size: .85rem;
+                                opacity: .88;
+                                letter-spacing: .03em;">
+                        Projets Réalisés
+                    </div>
+
+                    
+                    <div class="stat-progress-track"
+                         style="position: absolute;
+                                bottom: 0; left: 0;
+                                width: 100%; height: 4px;
+                                background: rgba(255,255,255,.15);">
+                        <div class="stat-progress-bar"
+                             style="height: 100%;
+                                    width: 0%;
+                                    background: #fff;
+                                    border-radius: 0 2px 2px 0;
+                                    transition: width .8s cubic-bezier(.4,0,.2,1);"
+                             data-percent="100">
+                        </div>
+                    </div>
+
+                </div>
+                            <div class="col-6 col-md-3 stat-item position-relative overflow-hidden"
+                     style="padding: 2.5rem 1rem 2rem;
+                            border-right: 1px solid rgba(255,255,255,.18);
+                            cursor: default;
+                            transition: background .3s ease;"
+                     data-max="300"
+                     onmouseover="this.style.background='rgba(0,0,0,.12)'"
+                     onmouseout="this.style.background='transparent'">
+
+                    
+                    <i class="bi bi-people-fill d-block mb-2"
+                       style="font-size: 1.6rem;
+                              opacity: .85;
+                              transition: transform .3s ease;"
+                       onmouseover="this.style.transform='scale(1.2) rotate(-8deg)'"
+                       onmouseout="this.style.transform='scale(1) rotate(0)'">
+                    </i>
+
+                    
+                    <div class="stat-valeur fw-800 lh-1 mb-1"
+                         style="font-size: clamp(2rem, 4vw, 2.8rem);
+                                font-weight: 800;
+                                transition: transform .25s ease;">
+                        +300
+                    </div>
+
+                    
+                    <div class="stat-label mb-3"
+                         style="font-size: .85rem;
+                                opacity: .88;
+                                letter-spacing: .03em;">
+                        Clients Heureux
+                    </div>
+
+                    
+                    <div class="stat-progress-track"
+                         style="position: absolute;
+                                bottom: 0; left: 0;
+                                width: 100%; height: 4px;
+                                background: rgba(255,255,255,.15);">
+                        <div class="stat-progress-bar"
+                             style="height: 100%;
+                                    width: 0%;
+                                    background: #fff;
+                                    border-radius: 0 2px 2px 0;
+                                    transition: width .8s cubic-bezier(.4,0,.2,1);"
+                             data-percent="100">
+                        </div>
+                    </div>
+
+                </div>
+                            <div class="col-6 col-md-3 stat-item position-relative overflow-hidden"
+                     style="padding: 2.5rem 1rem 2rem;
+                            border-right: 1px solid rgba(255,255,255,.18);
+                            cursor: default;
+                            transition: background .3s ease;"
+                     data-max="20"
+                     onmouseover="this.style.background='rgba(0,0,0,.12)'"
+                     onmouseout="this.style.background='transparent'">
+
+                    
+                    <i class="bi bi-calendar2-check-fill d-block mb-2"
+                       style="font-size: 1.6rem;
+                              opacity: .85;
+                              transition: transform .3s ease;"
+                       onmouseover="this.style.transform='scale(1.2) rotate(-8deg)'"
+                       onmouseout="this.style.transform='scale(1) rotate(0)'">
+                    </i>
+
+                    
+                    <div class="stat-valeur fw-800 lh-1 mb-1"
+                         style="font-size: clamp(2rem, 4vw, 2.8rem);
+                                font-weight: 800;
+                                transition: transform .25s ease;">
+                        12
+                    </div>
+
+                    
+                    <div class="stat-label mb-3"
+                         style="font-size: .85rem;
+                                opacity: .88;
+                                letter-spacing: .03em;">
+                        Ans d&#039;Expérience
+                    </div>
+
+                    
+                    <div class="stat-progress-track"
+                         style="position: absolute;
+                                bottom: 0; left: 0;
+                                width: 100%; height: 4px;
+                                background: rgba(255,255,255,.15);">
+                        <div class="stat-progress-bar"
+                             style="height: 100%;
+                                    width: 0%;
+                                    background: #fff;
+                                    border-radius: 0 2px 2px 0;
+                                    transition: width .8s cubic-bezier(.4,0,.2,1);"
+                             data-percent="60">
+                        </div>
+                    </div>
+
+                </div>
+                            <div class="col-6 col-md-3 stat-item position-relative overflow-hidden"
+                     style="padding: 2.5rem 1rem 2rem;
+                            border-right: 1px solid rgba(255,255,255,.18);
+                            cursor: default;
+                            transition: background .3s ease;"
+                     data-max="6"
+                     onmouseover="this.style.background='rgba(0,0,0,.12)'"
+                     onmouseout="this.style.background='transparent'">
+
+                    
+                    <i class="bi bi-grid-fill d-block mb-2"
+                       style="font-size: 1.6rem;
+                              opacity: .85;
+                              transition: transform .3s ease;"
+                       onmouseover="this.style.transform='scale(1.2) rotate(-8deg)'"
+                       onmouseout="this.style.transform='scale(1) rotate(0)'">
+                    </i>
+
+                    
+                    <div class="stat-valeur fw-800 lh-1 mb-1"
+                         style="font-size: clamp(2rem, 4vw, 2.8rem);
+                                font-weight: 800;
+                                transition: transform .25s ease;">
+                        6
+                    </div>
+
+                    
+                    <div class="stat-label mb-3"
+                         style="font-size: .85rem;
+                                opacity: .88;
+                                letter-spacing: .03em;">
+                        Services Offerts
+                    </div>
+
+                    
+                    <div class="stat-progress-track"
+                         style="position: absolute;
+                                bottom: 0; left: 0;
+                                width: 100%; height: 4px;
+                                background: rgba(255,255,255,.15);">
+                        <div class="stat-progress-bar"
+                             style="height: 100%;
+                                    width: 0%;
+                                    background: #fff;
+                                    border-radius: 0 2px 2px 0;
+                                    transition: width .8s cubic-bezier(.4,0,.2,1);"
+                             data-percent="100">
+                        </div>
+                    </div>
+
+                </div>
+            
+        </div>
+    </div>
+</section>
+
+
+
+    
+    <section id="services" class="section-py section-clair">
+    <div class="container">
+
+        
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-7 text-center">
+                <span class="text-rouge fw-semibold small text-uppercase
+                             letter-spacing-wide mb-2 d-block">
+                    Ce que nous faisons
+                </span>
+                <h2 class="section-title mb-3">Nos Services</h2>
+                <div class="divider-rouge mx-auto mb-4"></div>
+                <p class="section-subtitle mx-auto">
+                    L'unicreative, agence web, publicité et communication à Fès offre
+                    une multitude de services au Maroc.
+                </p>
+            </div>
+        </div>
+
+        
+        <div class="row g-4">
+                            <div class="col-md-6 col-lg-4">
+                    <div class="card-custom h-100 rounded-3 overflow-hidden">
+
+                        
+                                                    <div class="overflow-hidden" style="height:200px;">
+                                <img src="http://127.0.0.1:8765/images/services/covers/creation-site-web-1.jpg"
+                                     alt="Création Site Web"
+                                     class="w-100 h-100"
+                                     style="object-fit:cover;
+                                            transition:transform .4s ease;"
+                                     onerror="this.parentElement.style.background='#2A2A2A'"
+                                     onmouseover="this.style.transform='scale(1.05)'"
+                                     onmouseout="this.style.transform='scale(1)'">
+                            </div>
+                        
+                        
+                        <div class="p-4">
+
+                            
+                            <div class="d-flex align-items-center gap-3 mb-3">
+                                <div class="d-flex align-items-center justify-content-center
+                                            flex-shrink-0 rounded-2"
+                                     style="width:42px; height:42px;
+                                            background:rgba(227,30,36,.12);">
+                                    <i class="bi bi bi-globe text-rouge"
+                                       style="font-size:1.2rem;"></i>
+                                </div>
+                                <h3 class="h6 fw-700 mb-0">
+                                    Création Site Web
+                                </h3>
+                            </div>
+
+                            
+                            <p class="small mb-4" style="color:var(--texte-doux); line-height:1.7;">
+                                Nous allons vous aider à créer un site web (vitrine, e-Commerce, dynamique..) fiable, bien référencé (SEO) et optimisé p...
+                            </p>
+
+                            
+                            <a href="http://127.0.0.1:8765/services/creation-site-web"
+                               class="d-inline-flex align-items-center gap-2
+                                      text-rouge small fw-semibold text-decoration-none"
+                               style="transition: gap .2s ease;"
+                               onmouseover="this.style.gap='.6rem'"
+                               onmouseout="this.style.gap='.5rem'">
+                                En savoir plus
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                        
+                        <div class="position-absolute bottom-0 start-0 w-100"
+                             style="height:3px;
+                                    background:linear-gradient(90deg, #E31E24, transparent);
+                                    opacity:0;
+                                    transition:opacity .3s ease;"
+                             data-hover-bar></div>
+
+                    </div>
+                </div>
+                            <div class="col-md-6 col-lg-4">
+                    <div class="card-custom h-100 rounded-3 overflow-hidden">
+
+                        
+                                                    <div class="overflow-hidden" style="height:200px;">
+                                <img src="http://127.0.0.1:8765/images/services/covers/conception-graphique-1.jpg"
+                                     alt="Conception Graphique"
+                                     class="w-100 h-100"
+                                     style="object-fit:cover;
+                                            transition:transform .4s ease;"
+                                     onerror="this.parentElement.style.background='#2A2A2A'"
+                                     onmouseover="this.style.transform='scale(1.05)'"
+                                     onmouseout="this.style.transform='scale(1)'">
+                            </div>
+                        
+                        
+                        <div class="p-4">
+
+                            
+                            <div class="d-flex align-items-center gap-3 mb-3">
+                                <div class="d-flex align-items-center justify-content-center
+                                            flex-shrink-0 rounded-2"
+                                     style="width:42px; height:42px;
+                                            background:rgba(227,30,36,.12);">
+                                    <i class="bi bi bi-palette text-rouge"
+                                       style="font-size:1.2rem;"></i>
+                                </div>
+                                <h3 class="h6 fw-700 mb-0">
+                                    Conception Graphique
+                                </h3>
+                            </div>
+
+                            
+                            <p class="small mb-4" style="color:var(--texte-doux); line-height:1.7;">
+                                Nous allons créer pour vous un logo, cartes visite, flyers... de qualité qui vous permettra d&#039;attirer le regard de votre...
+                            </p>
+
+                            
+                            <a href="http://127.0.0.1:8765/services/conception-creation-graphique"
+                               class="d-inline-flex align-items-center gap-2
+                                      text-rouge small fw-semibold text-decoration-none"
+                               style="transition: gap .2s ease;"
+                               onmouseover="this.style.gap='.6rem'"
+                               onmouseout="this.style.gap='.5rem'">
+                                En savoir plus
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                        
+                        <div class="position-absolute bottom-0 start-0 w-100"
+                             style="height:3px;
+                                    background:linear-gradient(90deg, #E31E24, transparent);
+                                    opacity:0;
+                                    transition:opacity .3s ease;"
+                             data-hover-bar></div>
+
+                    </div>
+                </div>
+                            <div class="col-md-6 col-lg-4">
+                    <div class="card-custom h-100 rounded-3 overflow-hidden">
+
+                        
+                                                    <div class="overflow-hidden" style="height:200px;">
+                                <img src="http://127.0.0.1:8765/images/services/covers/impression-1.jpg"
+                                     alt="Impression Numérique Et Offset"
+                                     class="w-100 h-100"
+                                     style="object-fit:cover;
+                                            transition:transform .4s ease;"
+                                     onerror="this.parentElement.style.background='#2A2A2A'"
+                                     onmouseover="this.style.transform='scale(1.05)'"
+                                     onmouseout="this.style.transform='scale(1)'">
+                            </div>
+                        
+                        
+                        <div class="p-4">
+
+                            
+                            <div class="d-flex align-items-center gap-3 mb-3">
+                                <div class="d-flex align-items-center justify-content-center
+                                            flex-shrink-0 rounded-2"
+                                     style="width:42px; height:42px;
+                                            background:rgba(227,30,36,.12);">
+                                    <i class="bi bi bi-printer text-rouge"
+                                       style="font-size:1.2rem;"></i>
+                                </div>
+                                <h3 class="h6 fw-700 mb-0">
+                                    Impression Numérique Et Offset
+                                </h3>
+                            </div>
+
+                            
+                            <p class="small mb-4" style="color:var(--texte-doux); line-height:1.7;">
+                                Réaliser et imprimer tous vos supports de communication petite et grande format : affiches, menus, habillage véhicule...
+                            </p>
+
+                            
+                            <a href="http://127.0.0.1:8765/services/impression-numerique-offset"
+                               class="d-inline-flex align-items-center gap-2
+                                      text-rouge small fw-semibold text-decoration-none"
+                               style="transition: gap .2s ease;"
+                               onmouseover="this.style.gap='.6rem'"
+                               onmouseout="this.style.gap='.5rem'">
+                                En savoir plus
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                        
+                        <div class="position-absolute bottom-0 start-0 w-100"
+                             style="height:3px;
+                                    background:linear-gradient(90deg, #E31E24, transparent);
+                                    opacity:0;
+                                    transition:opacity .3s ease;"
+                             data-hover-bar></div>
+
+                    </div>
+                </div>
+                            <div class="col-md-6 col-lg-4">
+                    <div class="card-custom h-100 rounded-3 overflow-hidden">
+
+                        
+                                                    <div class="overflow-hidden" style="height:200px;">
+                                <img src="http://127.0.0.1:8765/images/services/covers/application-1.png"
+                                     alt="Création Des Applications"
+                                     class="w-100 h-100"
+                                     style="object-fit:cover;
+                                            transition:transform .4s ease;"
+                                     onerror="this.parentElement.style.background='#2A2A2A'"
+                                     onmouseover="this.style.transform='scale(1.05)'"
+                                     onmouseout="this.style.transform='scale(1)'">
+                            </div>
+                        
+                        
+                        <div class="p-4">
+
+                            
+                            <div class="d-flex align-items-center gap-3 mb-3">
+                                <div class="d-flex align-items-center justify-content-center
+                                            flex-shrink-0 rounded-2"
+                                     style="width:42px; height:42px;
+                                            background:rgba(227,30,36,.12);">
+                                    <i class="bi bi bi-phone text-rouge"
+                                       style="font-size:1.2rem;"></i>
+                                </div>
+                                <h3 class="h6 fw-700 mb-0">
+                                    Création Des Applications
+                                </h3>
+                            </div>
+
+                            
+                            <p class="small mb-4" style="color:var(--texte-doux); line-height:1.7;">
+                                Notre agence web à Fès vous accompagne dans la conception et la création de votre application web ou desktop de qualité...
+                            </p>
+
+                            
+                            <a href="http://127.0.0.1:8765/services/creation-application-logiciel"
+                               class="d-inline-flex align-items-center gap-2
+                                      text-rouge small fw-semibold text-decoration-none"
+                               style="transition: gap .2s ease;"
+                               onmouseover="this.style.gap='.6rem'"
+                               onmouseout="this.style.gap='.5rem'">
+                                En savoir plus
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                        
+                        <div class="position-absolute bottom-0 start-0 w-100"
+                             style="height:3px;
+                                    background:linear-gradient(90deg, #E31E24, transparent);
+                                    opacity:0;
+                                    transition:opacity .3s ease;"
+                             data-hover-bar></div>
+
+                    </div>
+                </div>
+                            <div class="col-md-6 col-lg-4">
+                    <div class="card-custom h-100 rounded-3 overflow-hidden">
+
+                        
+                                                    <div class="overflow-hidden" style="height:200px;">
+                                <img src="http://127.0.0.1:8765/images/services/covers/evenementielle-1.jpg"
+                                     alt="Événementielle"
+                                     class="w-100 h-100"
+                                     style="object-fit:cover;
+                                            transition:transform .4s ease;"
+                                     onerror="this.parentElement.style.background='#2A2A2A'"
+                                     onmouseover="this.style.transform='scale(1.05)'"
+                                     onmouseout="this.style.transform='scale(1)'">
+                            </div>
+                        
+                        
+                        <div class="p-4">
+
+                            
+                            <div class="d-flex align-items-center gap-3 mb-3">
+                                <div class="d-flex align-items-center justify-content-center
+                                            flex-shrink-0 rounded-2"
+                                     style="width:42px; height:42px;
+                                            background:rgba(227,30,36,.12);">
+                                    <i class="bi bi bi-calendar-event text-rouge"
+                                       style="font-size:1.2rem;"></i>
+                                </div>
+                                <h3 class="h6 fw-700 mb-0">
+                                    Événementielle
+                                </h3>
+                            </div>
+
+                            
+                            <p class="small mb-4" style="color:var(--texte-doux); line-height:1.7;">
+                                L&#039;unicreative à votre écoute pour réaliser vos projets de conception événementielle (Stands Design, Stands modulaires, f...
+                            </p>
+
+                            
+                            <a href="http://127.0.0.1:8765/services/conception-evenementielle"
+                               class="d-inline-flex align-items-center gap-2
+                                      text-rouge small fw-semibold text-decoration-none"
+                               style="transition: gap .2s ease;"
+                               onmouseover="this.style.gap='.6rem'"
+                               onmouseout="this.style.gap='.5rem'">
+                                En savoir plus
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                        
+                        <div class="position-absolute bottom-0 start-0 w-100"
+                             style="height:3px;
+                                    background:linear-gradient(90deg, #E31E24, transparent);
+                                    opacity:0;
+                                    transition:opacity .3s ease;"
+                             data-hover-bar></div>
+
+                    </div>
+                </div>
+                            <div class="col-md-6 col-lg-4">
+                    <div class="card-custom h-100 rounded-3 overflow-hidden">
+
+                        
+                                                    <div class="overflow-hidden" style="height:200px;">
+                                <img src="http://127.0.0.1:8765/images/services/covers/design-3d-1.jpg"
+                                     alt="Design Et Création 3D"
+                                     class="w-100 h-100"
+                                     style="object-fit:cover;
+                                            transition:transform .4s ease;"
+                                     onerror="this.parentElement.style.background='#2A2A2A'"
+                                     onmouseover="this.style.transform='scale(1.05)'"
+                                     onmouseout="this.style.transform='scale(1)'">
+                            </div>
+                        
+                        
+                        <div class="p-4">
+
+                            
+                            <div class="d-flex align-items-center gap-3 mb-3">
+                                <div class="d-flex align-items-center justify-content-center
+                                            flex-shrink-0 rounded-2"
+                                     style="width:42px; height:42px;
+                                            background:rgba(227,30,36,.12);">
+                                    <i class="bi bi bi-box text-rouge"
+                                       style="font-size:1.2rem;"></i>
+                                </div>
+                                <h3 class="h6 fw-700 mb-0">
+                                    Design Et Création 3D
+                                </h3>
+                            </div>
+
+                            
+                            <p class="small mb-4" style="color:var(--texte-doux); line-height:1.7;">
+                                L&#039;unicreative, vous accompagne dans la création, conception et modélisation 3D. Plans de Masse, Architecture...
+                            </p>
+
+                            
+                            <a href="http://127.0.0.1:8765/services/design-creation-3d"
+                               class="d-inline-flex align-items-center gap-2
+                                      text-rouge small fw-semibold text-decoration-none"
+                               style="transition: gap .2s ease;"
+                               onmouseover="this.style.gap='.6rem'"
+                               onmouseout="this.style.gap='.5rem'">
+                                En savoir plus
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                        
+                        <div class="position-absolute bottom-0 start-0 w-100"
+                             style="height:3px;
+                                    background:linear-gradient(90deg, #E31E24, transparent);
+                                    opacity:0;
+                                    transition:opacity .3s ease;"
+                             data-hover-bar></div>
+
+                    </div>
+                </div>
+                    </div>
+
+        
+        <div class="text-center mt-5">
+            <a href="http://127.0.0.1:8765/services"
+               class="btn btn-outline-rouge btn-lg px-5">
+                <i class="bi bi-grid me-2"></i>
+                Voir tous nos services
+            </a>
+        </div>
+
+    </div>
+</section>
+    
+    <section id="realisations" class="section-py section-blanc">
+    <div class="container">
+
+        
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-7 text-center anim-fade-up">
+                <span class="section-label">Notre Travail</span>
+                <h2 class="section-title mb-3">Nos Réalisations</h2>
+                <div class="divider-rouge mx-auto mb-4"></div>
+                <p class="section-subtitle mx-auto">
+                    Nos dernières réalisations Graphique, Web, Application, Logo...
+                </p>
+            </div>
+        </div>
+
+
+        
+        <div class="row g-3" id="grille-realisations">
+                            <div class="col-6 col-md-4 realisation-item anim-fade-up anim-delay-1"
+                     data-categorie="Site Web">
+
+                    <div class="position-relative overflow-hidden rounded-3 shadow-sm"
+                         style="aspect-ratio: 4/3; cursor: pointer;">
+
+                        
+                        <img src="http://127.0.0.1:8765/images/realisations/site-dynamique.jpg"
+                             alt="Site Web"
+                             class="w-100 h-100 realisation-img"
+                             style="object-fit: cover;
+                                    transition: transform .45s ease;"
+                             loading="lazy"
+                             onerror="this.src='http://127.0.0.1:8765/images/misc/placeholder.jpg'">
+
+                        
+                        <div class="position-absolute top-0 start-0 w-100 h-100
+                                    d-flex flex-column align-items-center
+                                    justify-content-center gap-2 realisation-overlay"
+                             style="background: rgba(227,30,36,.90);
+                                    opacity: 0;
+                                    transition: opacity .3s ease;
+                                    padding: 1rem;">
+
+                            <span class="badge px-3 py-1"
+                                  style="background: rgba(255,255,255,.2);
+                                         color: #fff;
+                                         font-size: .7rem;
+                                         letter-spacing: .06em;">
+                                Site Web
+                            </span>
+
+                            <h4 class="text-white fw-bold text-center mb-0 px-2"
+                                style="font-size: .9rem; line-height: 1.4;">
+                                Site Web
+                            </h4>
+
+                                                            <a href="https://www.saraprocmaroc.com"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="btn btn-sm btn-light mt-1 px-3">
+                                    <i class="bi bi-box-arrow-up-right me-1"></i>
+                                    Voir le site
+                                </a>
+                            
+                        </div>
+
+                    </div>
+                </div>
+                            <div class="col-6 col-md-4 realisation-item anim-fade-up anim-delay-2"
+                     data-categorie="Site Web">
+
+                    <div class="position-relative overflow-hidden rounded-3 shadow-sm"
+                         style="aspect-ratio: 4/3; cursor: pointer;">
+
+                        
+                        <img src="http://127.0.0.1:8765/images/realisations/site-ecommerce.jpg"
+                             alt="Site Web"
+                             class="w-100 h-100 realisation-img"
+                             style="object-fit: cover;
+                                    transition: transform .45s ease;"
+                             loading="lazy"
+                             onerror="this.src='http://127.0.0.1:8765/images/misc/placeholder.jpg'">
+
+                        
+                        <div class="position-absolute top-0 start-0 w-100 h-100
+                                    d-flex flex-column align-items-center
+                                    justify-content-center gap-2 realisation-overlay"
+                             style="background: rgba(227,30,36,.90);
+                                    opacity: 0;
+                                    transition: opacity .3s ease;
+                                    padding: 1rem;">
+
+                            <span class="badge px-3 py-1"
+                                  style="background: rgba(255,255,255,.2);
+                                         color: #fff;
+                                         font-size: .7rem;
+                                         letter-spacing: .06em;">
+                                Site Web
+                            </span>
+
+                            <h4 class="text-white fw-bold text-center mb-0 px-2"
+                                style="font-size: .9rem; line-height: 1.4;">
+                                Site Web
+                            </h4>
+
+                                                            <a href="https://www.oldy.ma"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="btn btn-sm btn-light mt-1 px-3">
+                                    <i class="bi bi-box-arrow-up-right me-1"></i>
+                                    Voir le site
+                                </a>
+                            
+                        </div>
+
+                    </div>
+                </div>
+                            <div class="col-6 col-md-4 realisation-item anim-fade-up anim-delay-3"
+                     data-categorie="Site Web">
+
+                    <div class="position-relative overflow-hidden rounded-3 shadow-sm"
+                         style="aspect-ratio: 4/3; cursor: pointer;">
+
+                        
+                        <img src="http://127.0.0.1:8765/images/realisations/site-internet.jpg"
+                             alt="Site Web"
+                             class="w-100 h-100 realisation-img"
+                             style="object-fit: cover;
+                                    transition: transform .45s ease;"
+                             loading="lazy"
+                             onerror="this.src='http://127.0.0.1:8765/images/misc/placeholder.jpg'">
+
+                        
+                        <div class="position-absolute top-0 start-0 w-100 h-100
+                                    d-flex flex-column align-items-center
+                                    justify-content-center gap-2 realisation-overlay"
+                             style="background: rgba(227,30,36,.90);
+                                    opacity: 0;
+                                    transition: opacity .3s ease;
+                                    padding: 1rem;">
+
+                            <span class="badge px-3 py-1"
+                                  style="background: rgba(255,255,255,.2);
+                                         color: #fff;
+                                         font-size: .7rem;
+                                         letter-spacing: .06em;">
+                                Site Web
+                            </span>
+
+                            <h4 class="text-white fw-bold text-center mb-0 px-2"
+                                style="font-size: .9rem; line-height: 1.4;">
+                                Site Web
+                            </h4>
+
+                                                            <a href="https://www.revedorient.net"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="btn btn-sm btn-light mt-1 px-3">
+                                    <i class="bi bi-box-arrow-up-right me-1"></i>
+                                    Voir le site
+                                </a>
+                            
+                        </div>
+
+                    </div>
+                </div>
+                            <div class="col-6 col-md-4 realisation-item anim-fade-up anim-delay-4"
+                     data-categorie="Site Web">
+
+                    <div class="position-relative overflow-hidden rounded-3 shadow-sm"
+                         style="aspect-ratio: 4/3; cursor: pointer;">
+
+                        
+                        <img src="http://127.0.0.1:8765/images/realisations/site-vitrine.jpg"
+                             alt="Site Web"
+                             class="w-100 h-100 realisation-img"
+                             style="object-fit: cover;
+                                    transition: transform .45s ease;"
+                             loading="lazy"
+                             onerror="this.src='http://127.0.0.1:8765/images/misc/placeholder.jpg'">
+
+                        
+                        <div class="position-absolute top-0 start-0 w-100 h-100
+                                    d-flex flex-column align-items-center
+                                    justify-content-center gap-2 realisation-overlay"
+                             style="background: rgba(227,30,36,.90);
+                                    opacity: 0;
+                                    transition: opacity .3s ease;
+                                    padding: 1rem;">
+
+                            <span class="badge px-3 py-1"
+                                  style="background: rgba(255,255,255,.2);
+                                         color: #fff;
+                                         font-size: .7rem;
+                                         letter-spacing: .06em;">
+                                Site Web
+                            </span>
+
+                            <h4 class="text-white fw-bold text-center mb-0 px-2"
+                                style="font-size: .9rem; line-height: 1.4;">
+                                Site Web
+                            </h4>
+
+                                                            <a href="https://www.filalimaths.com"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="btn btn-sm btn-light mt-1 px-3">
+                                    <i class="bi bi-box-arrow-up-right me-1"></i>
+                                    Voir le site
+                                </a>
+                            
+                        </div>
+
+                    </div>
+                </div>
+                            <div class="col-6 col-md-4 realisation-item anim-fade-up anim-delay-1"
+                     data-categorie="Site Web">
+
+                    <div class="position-relative overflow-hidden rounded-3 shadow-sm"
+                         style="aspect-ratio: 4/3; cursor: pointer;">
+
+                        
+                        <img src="http://127.0.0.1:8765/images/realisations/site-web.jpg"
+                             alt="Site Web"
+                             class="w-100 h-100 realisation-img"
+                             style="object-fit: cover;
+                                    transition: transform .45s ease;"
+                             loading="lazy"
+                             onerror="this.src='http://127.0.0.1:8765/images/misc/placeholder.jpg'">
+
+                        
+                        <div class="position-absolute top-0 start-0 w-100 h-100
+                                    d-flex flex-column align-items-center
+                                    justify-content-center gap-2 realisation-overlay"
+                             style="background: rgba(227,30,36,.90);
+                                    opacity: 0;
+                                    transition: opacity .3s ease;
+                                    padding: 1rem;">
+
+                            <span class="badge px-3 py-1"
+                                  style="background: rgba(255,255,255,.2);
+                                         color: #fff;
+                                         font-size: .7rem;
+                                         letter-spacing: .06em;">
+                                Site Web
+                            </span>
+
+                            <h4 class="text-white fw-bold text-center mb-0 px-2"
+                                style="font-size: .9rem; line-height: 1.4;">
+                                Site Web
+                            </h4>
+
+                                                            <a href="https://www.indh-ifrane.ma"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="btn btn-sm btn-light mt-1 px-3">
+                                    <i class="bi bi-box-arrow-up-right me-1"></i>
+                                    Voir le site
+                                </a>
+                            
+                        </div>
+
+                    </div>
+                </div>
+                            <div class="col-6 col-md-4 realisation-item anim-fade-up anim-delay-2"
+                     data-categorie="Site Web">
+
+                    <div class="position-relative overflow-hidden rounded-3 shadow-sm"
+                         style="aspect-ratio: 4/3; cursor: pointer;">
+
+                        
+                        <img src="http://127.0.0.1:8765/images/realisations/site.jpg"
+                             alt="Site Web"
+                             class="w-100 h-100 realisation-img"
+                             style="object-fit: cover;
+                                    transition: transform .45s ease;"
+                             loading="lazy"
+                             onerror="this.src='http://127.0.0.1:8765/images/misc/placeholder.jpg'">
+
+                        
+                        <div class="position-absolute top-0 start-0 w-100 h-100
+                                    d-flex flex-column align-items-center
+                                    justify-content-center gap-2 realisation-overlay"
+                             style="background: rgba(227,30,36,.90);
+                                    opacity: 0;
+                                    transition: opacity .3s ease;
+                                    padding: 1rem;">
+
+                            <span class="badge px-3 py-1"
+                                  style="background: rgba(255,255,255,.2);
+                                         color: #fff;
+                                         font-size: .7rem;
+                                         letter-spacing: .06em;">
+                                Site Web
+                            </span>
+
+                            <h4 class="text-white fw-bold text-center mb-0 px-2"
+                                style="font-size: .9rem; line-height: 1.4;">
+                                Site Web
+                            </h4>
+
+                                                            <a href="https://www.huilesdesaiss.com"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="btn btn-sm btn-light mt-1 px-3">
+                                    <i class="bi bi-box-arrow-up-right me-1"></i>
+                                    Voir le site
+                                </a>
+                            
+                        </div>
+
+                    </div>
+                </div>
+                    </div>
+
+        
+        <div class="text-center mt-5 anim-fade-up">
+            <a href="http://127.0.0.1:8765/realisations"
+               class="btn btn-rouge btn-lg px-5">
+                <i class="bi bi-images me-2"></i>
+                Voir toutes nos réalisations
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+    
+    <section id="valeurs" class="section-py section-clair">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+
+            
+            <div class="col-lg-5 anim-fade-left">
+
+                <span class="section-label">Notre ADN</span>
+                <h2 class="section-title mb-3">
+                    Pourquoi choisir<br>
+                    <span class="text-rouge">L'unicreative</span> ?
+                </h2>
+                <div class="divider-rouge mb-4"></div>
+
+                <p class="mb-4" style="color: var(--texte-doux); line-height: 1.9;">
+                    L&#039;unicreative basé à Fès, agence de publicité, communication et tout services print et web, un spécialiste dans la création des sites web (dynamique, eCommerce, vitrine...), la conception Graphique (cartes visite, flyers, brochures, logos, chartes graphiques...), l&#039;impression Numérique et Offset (bâches, affiches, habillage véhicule...), la Modélisation 3D (plans de masse...)
+                </p>
+
+                
+                <div class="row g-3 mb-4">
+                                            <div class="col-4">
+                            <div class="text-center p-3 rounded-3"
+                                 style="background: var(--blanc);
+                                        border: 1px solid var(--gris-border);">
+                                <div class="fw-800 text-rouge"
+                                     style="font-size: 1.4rem; font-weight: 800;">
+                                    +7000
+                                </div>
+                                <div class="small" style="color: var(--texte-doux);">
+                                    Projets
+                                </div>
+                            </div>
+                        </div>
+                                            <div class="col-4">
+                            <div class="text-center p-3 rounded-3"
+                                 style="background: var(--blanc);
+                                        border: 1px solid var(--gris-border);">
+                                <div class="fw-800 text-rouge"
+                                     style="font-size: 1.4rem; font-weight: 800;">
+                                    +300
+                                </div>
+                                <div class="small" style="color: var(--texte-doux);">
+                                    Clients
+                                </div>
+                            </div>
+                        </div>
+                                            <div class="col-4">
+                            <div class="text-center p-3 rounded-3"
+                                 style="background: var(--blanc);
+                                        border: 1px solid var(--gris-border);">
+                                <div class="fw-800 text-rouge"
+                                     style="font-size: 1.4rem; font-weight: 800;">
+                                    12ans
+                                </div>
+                                <div class="small" style="color: var(--texte-doux);">
+                                    Expérience
+                                </div>
+                            </div>
+                        </div>
+                                    </div>
+
+                <a href="http://127.0.0.1:8765/a-propos"
+                   class="btn btn-rouge px-4 py-2">
+                    <i class="bi bi-info-circle me-2"></i>En savoir plus
+                </a>
+
+            </div>
+
+            
+            <div class="col-lg-7">
+                <div class="row g-4">
+                                            <div class="col-sm-6 anim-zoom-in anim-delay-1">
+                            <div class="card-custom p-4 h-100 rounded-3 valeur-card"
+                                 style="position: relative; overflow: hidden;">
+
+                                
+                                <div class="position-absolute top-0 end-0"
+                                     style="font-size: 5rem;
+                                            font-weight: 900;
+                                            line-height: 1;
+                                            color: rgba(227,30,36,.05);
+                                            right: 1rem !important;
+                                            top: .5rem !important;
+                                            user-select: none;
+                                            transition: color .3s ease;"
+                                     data-num="01">
+                                    01
+                                </div>
+
+                                
+                                <div class="icone-badge mb-3 valeur-icon"
+                                     style="width: 50px; height: 50px;
+                                            font-size: 1.3rem; border-radius: 14px;">
+                                    <i class="bi bi-hand-thumbs-up"></i>
+                                </div>
+
+                                
+                                <h3 class="h6 fw-bold mb-2"
+                                    style="color: var(--texte);">
+                                    Engagement
+                                </h3>
+
+                                
+                                <p class="small mb-0"
+                                   style="color: var(--texte-doux); line-height: 1.75;">
+                                    L&#039;unicreative fait preuve d&#039;implication constante dans les projets et les enjeux de réussite du client. Nous mettons un point d&#039;honneur à réaliser les projets dans les délais impartis.
+                                </p>
+
+                                
+                                <div class="valeur-bar"
+                                     style="position: absolute;
+                                            bottom: 0; left: 0;
+                                            height: 3px; width: 0;
+                                            background: var(--rouge);
+                                            transition: width .4s ease;">
+                                </div>
+
+                            </div>
+                        </div>
+                                            <div class="col-sm-6 anim-zoom-in anim-delay-2">
+                            <div class="card-custom p-4 h-100 rounded-3 valeur-card"
+                                 style="position: relative; overflow: hidden;">
+
+                                
+                                <div class="position-absolute top-0 end-0"
+                                     style="font-size: 5rem;
+                                            font-weight: 900;
+                                            line-height: 1;
+                                            color: rgba(227,30,36,.05);
+                                            right: 1rem !important;
+                                            top: .5rem !important;
+                                            user-select: none;
+                                            transition: color .3s ease;"
+                                     data-num="02">
+                                    02
+                                </div>
+
+                                
+                                <div class="icone-badge mb-3 valeur-icon"
+                                     style="width: 50px; height: 50px;
+                                            font-size: 1.3rem; border-radius: 14px;">
+                                    <i class="bi bi-lightbulb"></i>
+                                </div>
+
+                                
+                                <h3 class="h6 fw-bold mb-2"
+                                    style="color: var(--texte);">
+                                    Créativité
+                                </h3>
+
+                                
+                                <p class="small mb-0"
+                                   style="color: var(--texte-doux); line-height: 1.75;">
+                                    Nos supports et contenus sont totalement personnalisés en phase de votre image, vos valeurs, vos objectifs et les tendances du moment.
+                                </p>
+
+                                
+                                <div class="valeur-bar"
+                                     style="position: absolute;
+                                            bottom: 0; left: 0;
+                                            height: 3px; width: 0;
+                                            background: var(--rouge);
+                                            transition: width .4s ease;">
+                                </div>
+
+                            </div>
+                        </div>
+                                            <div class="col-sm-6 anim-zoom-in anim-delay-3">
+                            <div class="card-custom p-4 h-100 rounded-3 valeur-card"
+                                 style="position: relative; overflow: hidden;">
+
+                                
+                                <div class="position-absolute top-0 end-0"
+                                     style="font-size: 5rem;
+                                            font-weight: 900;
+                                            line-height: 1;
+                                            color: rgba(227,30,36,.05);
+                                            right: 1rem !important;
+                                            top: .5rem !important;
+                                            user-select: none;
+                                            transition: color .3s ease;"
+                                     data-num="03">
+                                    03
+                                </div>
+
+                                
+                                <div class="icone-badge mb-3 valeur-icon"
+                                     style="width: 50px; height: 50px;
+                                            font-size: 1.3rem; border-radius: 14px;">
+                                    <i class="bi bi-graph-up-arrow"></i>
+                                </div>
+
+                                
+                                <h3 class="h6 fw-bold mb-2"
+                                    style="color: var(--texte);">
+                                    Performance
+                                </h3>
+
+                                
+                                <p class="small mb-0"
+                                   style="color: var(--texte-doux); line-height: 1.75;">
+                                    Notre objectif, vous proposer le meilleur du web grâce à une veille permanente dans tous nos cœurs de métier pour satisfaire nos clients.
+                                </p>
+
+                                
+                                <div class="valeur-bar"
+                                     style="position: absolute;
+                                            bottom: 0; left: 0;
+                                            height: 3px; width: 0;
+                                            background: var(--rouge);
+                                            transition: width .4s ease;">
+                                </div>
+
+                            </div>
+                        </div>
+                                            <div class="col-sm-6 anim-zoom-in anim-delay-4">
+                            <div class="card-custom p-4 h-100 rounded-3 valeur-card"
+                                 style="position: relative; overflow: hidden;">
+
+                                
+                                <div class="position-absolute top-0 end-0"
+                                     style="font-size: 5rem;
+                                            font-weight: 900;
+                                            line-height: 1;
+                                            color: rgba(227,30,36,.05);
+                                            right: 1rem !important;
+                                            top: .5rem !important;
+                                            user-select: none;
+                                            transition: color .3s ease;"
+                                     data-num="04">
+                                    04
+                                </div>
+
+                                
+                                <div class="icone-badge mb-3 valeur-icon"
+                                     style="width: 50px; height: 50px;
+                                            font-size: 1.3rem; border-radius: 14px;">
+                                    <i class="bi bi-patch-check"></i>
+                                </div>
+
+                                
+                                <h3 class="h6 fw-bold mb-2"
+                                    style="color: var(--texte);">
+                                    Qualité
+                                </h3>
+
+                                
+                                <p class="small mb-0"
+                                   style="color: var(--texte-doux); line-height: 1.75;">
+                                    Nous apportons par nos équipes expert des solutions pertinentes pour une communication ciblée de haute qualité à des tarifs très encourageants et abordable.
+                                </p>
+
+                                
+                                <div class="valeur-bar"
+                                     style="position: absolute;
+                                            bottom: 0; left: 0;
+                                            height: 3px; width: 0;
+                                            background: var(--rouge);
+                                            transition: width .4s ease;">
+                                </div>
+
+                            </div>
+                        </div>
+                                    </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    
+    <section id="clients" class="py-5 section-clair">
+    <div class="container">
+
+        
+        <div class="text-center mb-5 anim-fade-up">
+            <span class="section-label">Ils nous font confiance</span>
+            <h2 class="section-title mb-3">Nos Clients</h2>
+            <div class="divider-rouge mx-auto"></div>
+        </div>
+
+    </div>
+
+    
+    <div class="clients-track-wrapper position-relative overflow-hidden">
+
+        
+        <div class="position-absolute top-0 start-0 h-100"
+             style="width: 140px; z-index: 2; pointer-events: none;
+                    background: linear-gradient(to right,
+                                var(--gris-clair), transparent);">
+        </div>
+
+        
+        <div class="position-absolute top-0 end-0 h-100"
+             style="width: 140px; z-index: 2; pointer-events: none;
+                    background: linear-gradient(to left,
+                                var(--gris-clair), transparent);">
+        </div>
+
+        
+        <div class="clients-track d-flex align-items-center gap-5 py-3"
+             style="width: max-content;
+                    animation: scrollLogos 35s linear infinite;">
+
+                                                <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-1.png"
+                             alt="Client 1"
+                             title="Client 1"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-2.png"
+                             alt="Client 2"
+                             title="Client 2"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-3.png"
+                             alt="Client 3"
+                             title="Client 3"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-4.png"
+                             alt="Client 4"
+                             title="Client 4"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-5.png"
+                             alt="Client 5"
+                             title="Client 5"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-6.png"
+                             alt="Client 6"
+                             title="Client 6"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-7.png"
+                             alt="Client 7"
+                             title="Client 7"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-8.png"
+                             alt="Client 8"
+                             title="Client 8"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-9.png"
+                             alt="Client 9"
+                             title="Client 9"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-11.png"
+                             alt="Client 11"
+                             title="Client 11"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-12.png"
+                             alt="Client 12"
+                             title="Client 12"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-13.png"
+                             alt="Client 13"
+                             title="Client 13"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-14.png"
+                             alt="Client 14"
+                             title="Client 14"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-15.png"
+                             alt="Client 15"
+                             title="Client 15"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-16.png"
+                             alt="Client 16"
+                             title="Client 16"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-17.png"
+                             alt="Client 17"
+                             title="Client 17"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-18.png"
+                             alt="Client 18"
+                             title="Client 18"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-19.png"
+                             alt="Client 19"
+                             title="Client 19"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-20.png"
+                             alt="Client 20"
+                             title="Client 20"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-21.png"
+                             alt="Client 21"
+                             title="Client 21"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-22.png"
+                             alt="Client 22"
+                             title="Client 22"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-23.png"
+                             alt="Client 23"
+                             title="Client 23"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                                                <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-1.png"
+                             alt="Client 1"
+                             title="Client 1"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-2.png"
+                             alt="Client 2"
+                             title="Client 2"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-3.png"
+                             alt="Client 3"
+                             title="Client 3"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-4.png"
+                             alt="Client 4"
+                             title="Client 4"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-5.png"
+                             alt="Client 5"
+                             title="Client 5"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-6.png"
+                             alt="Client 6"
+                             title="Client 6"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-7.png"
+                             alt="Client 7"
+                             title="Client 7"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-8.png"
+                             alt="Client 8"
+                             title="Client 8"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-9.png"
+                             alt="Client 9"
+                             title="Client 9"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-11.png"
+                             alt="Client 11"
+                             title="Client 11"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-12.png"
+                             alt="Client 12"
+                             title="Client 12"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-13.png"
+                             alt="Client 13"
+                             title="Client 13"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-14.png"
+                             alt="Client 14"
+                             title="Client 14"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-15.png"
+                             alt="Client 15"
+                             title="Client 15"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-16.png"
+                             alt="Client 16"
+                             title="Client 16"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-17.png"
+                             alt="Client 17"
+                             title="Client 17"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-18.png"
+                             alt="Client 18"
+                             title="Client 18"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-19.png"
+                             alt="Client 19"
+                             title="Client 19"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-20.png"
+                             alt="Client 20"
+                             title="Client 20"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-21.png"
+                             alt="Client 21"
+                             title="Client 21"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-22.png"
+                             alt="Client 22"
+                             title="Client 22"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                                    <div class="clients-logo-item flex-shrink-0"
+                         style="width: 130px;">
+                        <img src="http://127.0.0.1:8765/images/clients/client-23.png"
+                             alt="Client 23"
+                             title="Client 23"
+                             class="w-100"
+                             style="height: 55px;
+                                    object-fit: contain;
+                                    filter: grayscale(100%) opacity(.5);
+                                    transition: filter .35s ease, transform .35s ease;"
+                             onmouseover="this.style.filter='grayscale(0%) opacity(1)';
+                                          this.style.transform='scale(1.12)'"
+                             onmouseout="this.style.filter='grayscale(100%) opacity(.5)';
+                                         this.style.transform='scale(1)'"
+                             onerror="this.parentElement.style.display='none'">
+                    </div>
+                            
+        </div>
+    </div>
+
+</section>
+    
+    <section id="cta-final" class="py-5 position-relative overflow-hidden section-clair">
+
+    
+    <div class="position-absolute"
+         style="width:500px; height:500px; border-radius:50%;
+                border:1px solid rgba(227,30,36,.08);
+                top:50%; left:60%;
+                transform:translate(-50%,-50%);
+                pointer-events:none;">
+    </div>
+    <div class="position-absolute"
+         style="width:300px; height:300px; border-radius:50%;
+                background:rgba(227,30,36,.04);
+                top:50%; left:65%;
+                transform:translate(-50%,-50%);
+                pointer-events:none;">
+    </div>
+
+    <div class="container position-relative">
+        <div class="row justify-content-center text-center">
+            <div class="col-lg-8">
+
+                <span class="text-rouge fw-semibold small text-uppercase mb-3 d-block">
+                    Passons à l'action
+                </span>
+
+                <h2 class="section-title mb-3">
+                    Prêt à donner vie à<br>votre projet ?
+                </h2>
+
+                <p class="mb-5" style="color:var(--texte-doux); font-size:1.1rem;">
+                    "Plus vous êtes visible, plus vous attirez de clients"
+                </p>
+
+                <div class="d-flex flex-column flex-sm-row
+                            justify-content-center gap-3">
+
+                    <a href="http://127.0.0.1:8765/devis"
+                       class="btn btn-rouge btn-lg px-5 py-3">
+                        <i class="bi bi-send-fill me-2"></i>
+                        Demander un devis gratuit
+                    </a>
+
+                    <a href="tel:+212535653985"
+                       class="btn btn-outline-light btn-lg px-5 py-3" style="color:var(--rouge); border-color:var(--rouge);">
+                        <i class="bi bi-telephone-fill me-2"></i>
+                        05 35 65 39 85
+                    </a>
+
+                </div>
+
+                
+                <div class="d-flex flex-wrap justify-content-center gap-4 mt-4">
+                                            <span style="color:var(--texte-doux); font-size:.85rem;">
+                            <i class="bi bi-check-circle text-rouge me-1"></i>
+                            Réponse sous 24h
+                        </span>
+                                            <span style="color:var(--texte-doux); font-size:.85rem;">
+                            <i class="bi bi-check-circle text-rouge me-1"></i>
+                            Devis 100% gratuit
+                        </span>
+                                            <span style="color:var(--texte-doux); font-size:.85rem;">
+                            <i class="bi bi-check-circle text-rouge me-1"></i>
+                            Sans engagement
+                        </span>
+                                    </div>
+
+            </div>
+        </div>
+    </div>
+
+</section>
+    </main>
+
+    
+    <footer class="footer-agence mt-auto">
+    <div class="container py-5">
+        <div class="row g-5">
+
+            
+            <div class="col-lg-4 col-md-6">
+                <a href="http://127.0.0.1:8765" class="d-inline-block mb-3">
+                    <img src="http://127.0.0.1:8765/images/logo/logo.png"
+                         alt="L&#039;unicreative"
+                         height="40"
+                         onerror="this.style.display='none'">
+                </a>
+                <p class="small mb-4" style="color:rgba(255,255,255,.6); line-height:1.75;">
+                    Agence web, publicité et communication à Fès.
+                    Spécialisée dans la création de sites web, la conception graphique,
+                    l'impression et la modélisation 3D.
+                </p>
+
+                
+                <div class="d-flex gap-2">
+                                            <a href="https://www.facebook.com/Imagin-Creative-399997584176202/"
+                           class="social-icon"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                                        <a href="https://wa.me/212661881553"
+                       class="social-icon"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="WhatsApp">
+                        <i class="bi bi-whatsapp"></i>
+                    </a>
+                    <a href="mailto:lunicreative.maroc@gmail.com"
+                       class="social-icon"
+                       aria-label="Email">
+                        <i class="bi bi-envelope"></i>
+                    </a>
+                </div>
+            </div>
+
+            
+            <div class="col-lg-2 col-md-6 col-6">
+                <h6 class="footer-title">Nos Services</h6>
+                <ul class="list-unstyled small">
+                                            <li class="mb-2">
+                            <a href="http://127.0.0.1:8765/services/creation-site-web">
+                                Création Site Web
+                            </a>
+                        </li>
+                                            <li class="mb-2">
+                            <a href="http://127.0.0.1:8765/services/conception-creation-graphique">
+                                Conception Graphique
+                            </a>
+                        </li>
+                                            <li class="mb-2">
+                            <a href="http://127.0.0.1:8765/services/impression-numerique-offset">
+                                Impression Numérique Et Offset
+                            </a>
+                        </li>
+                                            <li class="mb-2">
+                            <a href="http://127.0.0.1:8765/services/creation-application-logiciel">
+                                Création Des Applications
+                            </a>
+                        </li>
+                                            <li class="mb-2">
+                            <a href="http://127.0.0.1:8765/services/conception-evenementielle">
+                                Événementielle
+                            </a>
+                        </li>
+                                            <li class="mb-2">
+                            <a href="http://127.0.0.1:8765/services/design-creation-3d">
+                                Design Et Création 3D
+                            </a>
+                        </li>
+                                    </ul>
+            </div>
+
+            
+            <div class="col-lg-2 col-md-6 col-6">
+                <h6 class="footer-title">Liens rapides</h6>
+                <ul class="list-unstyled small">
+                    <li class="mb-2"><a href="http://127.0.0.1:8765">Accueil</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:8765/a-propos">À Propos</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:8765/realisations">Réalisations</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:8765/carriere">Carrière</a></li>
+                    <li class="mb-2"><a href="http://127.0.0.1:8765/contact">Contact</a></li>
+                    <li class="mb-2">
+                        <a href="http://127.0.0.1:8765/devis" class="text-rouge fw-semibold">
+                            Demande de devis
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            
+            <div class="col-lg-4 col-md-6">
+                <h6 class="footer-title">Contact</h6>
+                <ul class="list-unstyled small">
+
+                    <li class="mb-3 d-flex gap-3">
+                        <i class="bi bi-geo-alt-fill text-rouge mt-1 flex-shrink-0"></i>
+                        <span style="color:rgba(255,255,255,.7);">
+                            Av Lalla Hasnae, Bureaux Ibn Yassin à côté de l&#039;institut français, Fès
+                        </span>
+                    </li>
+
+                    <li class="mb-3 d-flex align-items-center gap-3">
+                        <i class="bi bi-telephone-fill text-rouge flex-shrink-0"></i>
+                        <a href="tel:+212535653985">
+                            05 35 65 39 85
+                        </a>
+                    </li>
+
+                    <li class="mb-3 d-flex align-items-center gap-3">
+                        <i class="bi bi-envelope-fill text-rouge flex-shrink-0"></i>
+                        <a href="mailto:lunicreative.maroc@gmail.com">
+                            lunicreative.maroc@gmail.com
+                        </a>
+                    </li>
+
+                    <li class="d-flex align-items-center gap-3">
+                        <i class="bi bi-clock-fill text-rouge flex-shrink-0"></i>
+                        <span style="color:rgba(255,255,255,.7);">
+                            Lun–Ven : 9h00–19h00<br>
+                            Samedi : 9h00–13h00
+                        </span>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    
+    <div class="footer-bottom">
+        <div class="container py-3">
+            <div class="d-flex flex-column flex-md-row
+                        justify-content-between align-items-center gap-2">
+                <span>
+                    &copy; 2026 L&#039;unicreative.
+                    Tous droits réservés.
+                </span>
+                <span>
+                    Fès, Maroc
+                    <span class="mx-2" style="color:rgba(255,255,255,.2);">|</span>
+                    <a href="http://127.0.0.1:8765/devis" class="text-rouge">
+                        Demande de devis
+                    </a>
+                </span>
+            </div>
+        </div>
+    </div>
+
+</footer>
+
+    <div class="floating-actions" id="floatingActions">
+
+        
+        <a href="https://wa.me/212661881553"
+        target="_blank" rel="noopener noreferrer"
+        class="floating-btn floating-whatsapp"
+        aria-label="WhatsApp"
+        title="WhatsApp">
+            <i class="bi bi-whatsapp"></i>
+            <span class="floating-label">WhatsApp</span>
+        </a>
+
+        
+        <a href="https://www.facebook.com/Imagin-Creative-399997584176202/"
+        target="_blank" rel="noopener noreferrer"
+        class="floating-btn floating-facebook"
+        aria-label="Facebook"
+        title="Facebook">
+            <i class="bi bi-facebook"></i>
+            <span class="floating-label">Facebook</span>
+        </a>
+
+        
+        <a href="mailto:lunicreative.maroc@gmail.com"
+        class="floating-btn floating-email"
+        aria-label="Email"
+        title="lunicreative.maroc@gmail.com">
+            <i class="bi bi-envelope-fill"></i>
+            <span class="floating-label">lunicreative.maroc@gmail.com</span>
+        </a>
+
+        
+        <button class="floating-btn floating-top" id="backToTop"
+                aria-label="Retour en haut"
+                title="Retour en haut"
+                style="opacity: 0; pointer-events: none;"
+                onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+            <i class="bi bi-chevron-up"></i>
+        </button>
+
+    </div>
+
+    
+    <script>
+(function () {
+    const items = document.querySelectorAll('.stat-item');
+
+    items.forEach(function (item) {
+        const bar     = item.querySelector('.stat-progress-bar');
+        const valeur  = item.querySelector('.stat-valeur');
+        const percent = parseFloat(bar?.dataset.percent ?? 0);
+
+        item.addEventListener('mouseenter', function () {
+            // Barre de progression
+            if (bar) bar.style.width = percent + '%';
+            // Chiffre légèrement agrandi
+            if (valeur) valeur.style.transform = 'scale(1.08)';
+        });
+
+        item.addEventListener('mouseleave', function () {
+            if (bar) bar.style.width = '0%';
+            if (valeur) valeur.style.transform = 'scale(1)';
+        });
+    });
+})();
+</script>
+<script>
+(function () {
+    const filtres = document.querySelectorAll('#filtres-realisations .filtre-btn');
+    const items   = document.querySelectorAll('#grille-realisations .realisation-item');
+
+    // ── Filtres ──
+    filtres.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            const filtre = this.dataset.filtre;
+
+            // Reset tous les boutons
+            filtres.forEach(function (b) {
+                b.classList.remove('active', 'btn-rouge');
+                b.style.background = 'var(--gris-clair)';
+                b.style.color      = 'var(--texte-doux)';
+                b.style.border     = '1px solid var(--gris-border)';
+            });
+
+            // Activer le bouton cliqué
+            this.classList.add('active', 'btn-rouge');
+            this.style.background = '';
+            this.style.color      = '';
+            this.style.border     = '';
+
+            // Filtrer les items avec animation
+            items.forEach(function (item, idx) {
+                const visible = filtre === 'tous' ||
+                                item.dataset.categorie === filtre;
+
+                if (visible) {
+                    item.style.display = '';
+                    // Réinitialise puis anime
+                    item.style.opacity   = '0';
+                    item.style.transform = 'scale(.94) translateY(12px)';
+                    setTimeout(function () {
+                        item.style.transition = 'opacity .35s ease, transform .35s ease';
+                        item.style.opacity    = '1';
+                        item.style.transform  = 'scale(1) translateY(0)';
+                    }, 20 + (idx % 6) * 40);
+                } else {
+                    item.style.transition = 'opacity .2s ease';
+                    item.style.opacity    = '0';
+                    setTimeout(function () { item.style.display = 'none'; }, 220);
+                }
+            });
+        });
+    });
+
+    // ── Hover overlay ──
+    items.forEach(function (item) {
+        const overlay = item.querySelector('.realisation-overlay');
+        const img     = item.querySelector('.realisation-img');
+        if (!overlay) return;
+
+        item.addEventListener('mouseenter', function () {
+            overlay.style.opacity = '1';
+            if (img) img.style.transform = 'scale(1.08)';
+        });
+        item.addEventListener('mouseleave', function () {
+            overlay.style.opacity = '0';
+            if (img) img.style.transform = 'scale(1)';
+        });
+    });
+})();
+</script>
+
+    
+    <script>
+        // Ajoute la classe .scrolled à la navbar quand on descend
+        const navbar = document.querySelector('.navbar-agence');
+        if (navbar) {
+            window.addEventListener('scroll', () => {
+                navbar.classList.toggle('scrolled', window.scrollY > 40);
+            }, { passive: true });
+        }
+    </script>
+
+</body>
+</html>
